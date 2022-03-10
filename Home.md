@@ -1,1 +1,1 @@
-Welcome to the wangzhuandashen wiki!
+欢迎来到网赚大神的永久wiki!
